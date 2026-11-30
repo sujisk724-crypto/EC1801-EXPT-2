@@ -1,6 +1,8 @@
 # EXPT 2 - Verification of Logic Gates
 ### SIMULATION AND VERIFICATION OF AND, OR, AND NOT GATES
 ## Aim
+# Name : sujith S K
+# referance number : 26013061
 To design, implement, and verify the functionality of basic AND, OR, and NOT logic gates using Verilog HDL, and verify the functionality using Synopsys VCS and DVE.
 # Software Required
 •	Synopsys VCS
@@ -20,10 +22,13 @@ Logic gates are the basic building blocks of digital systems. NAND and NOR are u
 File name	Purpose
 logic_gates.v	Logic-gate RTL
 logic_gates_tb.v	All input combinations and VCD generation
- # Verilog  Program
+ 
+# Verilog  Program
+<img width="1600" height="900" alt="WhatsApp Image 2026-11-30 at 11 58 53 AM" src="https://github.com/user-attachments/assets/7c3fe435-109b-4319-b3f9-5b1ea2a5e0a4" />
 
 # **Test Bench Program**
 
+<img width="1600" height="900" alt="WhatsApp Image 2026-11-30 at 11 59 08 AM" src="https://github.com/user-attachments/assets/2dc58afc-6bd0-4a0a-9218-2444b84c6a01" />
 
 
 
@@ -78,6 +83,7 @@ Y_NOT = A'
 The design was compiled and simulated using Synopsys VCS, and the functionality was verified using DVE waveform analysis, matching the expected truth table.
 Output
 # OUTPUT
+<img width="1600" height="862" alt="WhatsApp Image 2026-11-30 at 11 59 08 AM (1)" src="https://github.com/user-attachments/assets/420b1385-3818-4b52-87f1-dcd8c7d1fab0" />
 
 
  
